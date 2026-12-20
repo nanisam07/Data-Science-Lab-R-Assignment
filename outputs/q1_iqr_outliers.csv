@@ -1,0 +1,8 @@
+"Variable","Lower_Fence","Upper_Fence","Outlier_Count"
+"PassengerId",-444,1336,0
+"Survived",-1.5,2.5,0
+"Pclass",0.5,4.5,0
+"Age",2.5,54.5,66
+"SibSp",-1.5,2.5,46
+"Parch",0,0,213
+"Fare",-26.724,65.6344,116
